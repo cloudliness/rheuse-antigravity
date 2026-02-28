@@ -1,0 +1,109 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "Home" [ref=e5] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=e6] [cursor=pointer]:
+          - /url: /shop
+        - link "Our Mission" [ref=e7] [cursor=pointer]:
+          - /url: /about
+      - link "Rheuse utensils" [ref=e9] [cursor=pointer]:
+        - /url: /
+        - heading "Rheuse utensils" [level=1] [ref=e10]
+      - generic [ref=e11]:
+        - img [ref=e12] [cursor=pointer]
+        - link [ref=e15] [cursor=pointer]:
+          - /url: /account
+          - img [ref=e16]
+        - img [ref=e20] [cursor=pointer]
+    - generic [ref=e23]:
+      - img "Sustainable Lifestyle" [ref=e24]
+      - generic [ref=e26]:
+        - paragraph [ref=e27]: Earthy. Sustainable. Everlasting.
+        - heading "Elevate your everyday with purpose." [level=1] [ref=e28]:
+          - text: Elevate your everyday
+          - text: with purpose.
+        - link "Shop the Collection" [ref=e29] [cursor=pointer]:
+          - /url: /shop
+          - text: Shop the Collection
+          - img [ref=e30]
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - heading "The Essentials" [level=2] [ref=e35]
+          - paragraph [ref=e36]: Crafted from nature, designed for longevity.
+        - link "View All" [ref=e37] [cursor=pointer]:
+          - /url: /shop
+      - generic [ref=e38]:
+        - link "Bamboo Straw Set Quick Add Straws Bamboo Straw Set $12.00" [ref=e39] [cursor=pointer]:
+          - /url: /product/1
+          - generic [ref=e40]:
+            - img "Bamboo Straw Set" [ref=e41]
+            - button "Quick Add" [ref=e43]
+          - generic [ref=e44]:
+            - paragraph [ref=e45]: Straws
+            - heading "Bamboo Straw Set" [level=3] [ref=e46]
+            - paragraph [ref=e47]: $12.00
+        - link "Organic Linen Napkins Quick Add Tableware Organic Linen Napkins $24.00" [ref=e48] [cursor=pointer]:
+          - /url: /product/2
+          - generic [ref=e49]:
+            - img "Organic Linen Napkins" [ref=e50]
+            - button "Quick Add" [ref=e52]
+          - generic [ref=e53]:
+            - paragraph [ref=e54]: Tableware
+            - heading "Organic Linen Napkins" [level=3] [ref=e55]
+            - paragraph [ref=e56]: $24.00
+        - link "Evergreen Water Bottle Quick Add Hydration Evergreen Water Bottle $35.00" [ref=e57] [cursor=pointer]:
+          - /url: /product/3
+          - generic [ref=e58]:
+            - img "Evergreen Water Bottle" [ref=e59]
+            - button "Quick Add" [ref=e61]
+          - generic [ref=e62]:
+            - paragraph [ref=e63]: Hydration
+            - heading "Evergreen Water Bottle" [level=3] [ref=e64]
+            - paragraph [ref=e65]: $35.00
+    - generic [ref=e67]:
+      - heading "Reducing waste, one sip at a time." [level=2] [ref=e68]
+      - paragraph [ref=e69]: "Our mission is simple: to provide high-quality, reusable alternatives to single-use plastics. Every Rheuse product is sourced ethically and designed to last a lifetime, ensuring that your commitment to the planet doesn't compromise on style or utility."
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - heading "Rheuse Utensils" [level=2] [ref=e73]
+          - paragraph [ref=e74]: Join our journey towards a more sustainable future. Subscribe for updates on new collections and eco-friendly tips.
+        - generic [ref=e75]:
+          - heading "Quick Links" [level=4] [ref=e76]
+          - list [ref=e77]:
+            - listitem [ref=e78]:
+              - link "Shop All" [ref=e79] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=e80]:
+              - link "Our Story" [ref=e81] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e82]:
+              - link "Shipping & Returns" [ref=e83] [cursor=pointer]:
+                - /url: /shipping
+        - generic [ref=e84]:
+          - heading "Support" [level=4] [ref=e85]
+          - list [ref=e86]:
+            - listitem [ref=e87]:
+              - link "FAQ" [ref=e88] [cursor=pointer]:
+                - /url: /faq
+            - listitem [ref=e89]:
+              - link "Contact us" [ref=e90] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e91]:
+              - link "Privacy Policy" [ref=e92] [cursor=pointer]:
+                - /url: /privacy
+      - generic [ref=e93]:
+        - paragraph [ref=e94]: © 2026 Rheuse Utensils. All rights reserved.
+        - generic [ref=e95]:
+          - generic [ref=e96]: Instagram
+          - generic [ref=e97]: Pinterest
+          - generic [ref=e98]: Twitter
+  - button "Open Next.js Dev Tools" [ref=e104] [cursor=pointer]:
+    - img [ref=e105]
+```

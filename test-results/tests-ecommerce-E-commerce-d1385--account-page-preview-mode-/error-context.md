@@ -1,0 +1,42 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "Home" [ref=e5] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=e6] [cursor=pointer]:
+          - /url: /shop
+        - link "Our Mission" [ref=e7] [cursor=pointer]:
+          - /url: /about
+      - link "Rheuse utensils" [ref=e9] [cursor=pointer]:
+        - /url: /
+        - heading "Rheuse utensils" [level=1] [ref=e10]
+      - generic [ref=e11]:
+        - img [ref=e12] [cursor=pointer]
+        - link [ref=e15] [cursor=pointer]:
+          - /url: /account
+          - img [ref=e16]
+        - img [ref=e20] [cursor=pointer]
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - heading "Login" [level=1] [ref=e25]
+        - paragraph [ref=e26]: "Please enter your e-mail and password:"
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e29]:
+            - generic [ref=e30]: E-mail
+            - textbox "you@example.com" [ref=e31]
+          - generic [ref=e32]:
+            - generic [ref=e33]: Password
+            - textbox "••••••••" [ref=e34]
+        - generic [ref=e35]:
+          - button "Sign In" [ref=e36]
+          - button "Create Account" [ref=e37]
+        - button "Forgot your password?" [ref=e39]
+  - button "Open Next.js Dev Tools" [ref=e45] [cursor=pointer]:
+    - img [ref=e46]
+  - alert [ref=e49]
+```

@@ -1,26 +1,62 @@
 @import "tailwindcss";
 
+@theme {
+  --color-background: #ffffff;
+  --color-foreground: #121212;
+  --color-primary: #2d4a3e;
+  /* Earthy Green */
+  --color-secondary: #f4f4f4;
+  --color-accent: #e59a59;
+  /* Warm Sand */
+  --color-muted: #707070;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", system-ui, serif;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: 255 255 255;
+  --foreground: 18 18 18;
+  --primary: 45 74 62;
+  --accent: 229 154 89;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display tracking-tight text-primary;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Shopify-like glassmorphism for navigation/cart */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Premium smooth transitions */
+* {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.button-shopify {
+  @apply bg-primary text-white px-8 py-3 rounded-none uppercase tracking-widest text-sm font-bold hover:bg-primary/90 active:scale-95 disabled:bg-muted;
+}
+
+.input-shopify {
+  @apply border border-gray-200 px-4 py-2 focus:border-primary outline-none rounded-none w-full;
+}
+
+.capitalize-none {
+  text-transform: none !important;
 }
